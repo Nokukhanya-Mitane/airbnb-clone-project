@@ -140,17 +140,43 @@ Ratings
 
 Advanced filters such as amenities (future enhancement)
 
-🔐 Security & Access Control
+🔐 API Security
 
-Authentication using tokens or sessions
+Securing the backend APIs of the AirBnB Clone is a critical part of the project to protect user data and prevent unauthorized access. The following security mechanisms are implemented or planned:
 
-Authorization based on user roles
+Authentication
 
-Input validation and sanitization
+Users authenticate using secure credentials.
 
-Rate limiting to prevent abuse
+Token-based authentication (e.g., JWT) is used to maintain stateless sessions.
 
-Secure data handling with HTTPS
+Only authenticated users can access protected API endpoints.
+
+Authorization
+
+Role-based access control is enforced (guest, host, admin).
+
+Users can only access or modify resources they own.
+
+Hosts can manage their own properties, while guests can only book and review.
+
+Input Validation & Sanitization
+
+All incoming API data is validated before processing.
+
+Prevents common vulnerabilities such as SQL Injection and XSS attacks.
+
+Rate Limiting
+
+Limits the number of API requests per user or IP address.
+
+Protects the system against brute-force and denial-of-service attacks.
+
+Data Protection
+
+Sensitive data such as passwords are securely hashed.
+
+All API communication is intended to be served over HTTPS to protect data in transit.
 
 ### Why Security is Crucial
 
