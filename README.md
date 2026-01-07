@@ -69,45 +69,88 @@ The database for the AirBnB Clone project is designed to manage users, propertie
 - **One-to-Many:** A **Property** can have multiple **Reviews**
 - **One-to-One:** A **Booking** has one **Payment** > This relational structure ensures clean data separation and scalability as more features are added to the project.
 
-The AirBnB Clone project consists of several core features that replicate key functionalities of the real AirBnB platform:
+🔧 Feature Breakdown
+🔐 User Management
 
-- **User Management**  
-  Handles user registration, authentication, and profile management. Users can sign up as guests or hosts, log in securely, and manage their personal information and bookings.
+User registration and authentication
 
-- **Property Management**  
-  Allows hosts to create, update, and delete property listings. Each listing includes details such as title, location, description, images, and pricing, enabling hosts to manage their accommodations.
+Secure password hashing
 
-- **Booking System**  
-  Enables guests to search for available properties, select dates, and make bookings. It includes validation to prevent double bookings and calculates the total price based on the length of stay.
+Role-based access control (guest, host, admin)
 
-- **Payment Integration**  
-  Simulates or integrates payment processing to handle transactions securely. Tracks payment status to ensure confirmation before finalizing bookings.
+Profile management
 
-- **Reviews & Ratings**  
-  Allows guests to leave feedback and ratings for properties after their stay. This feature helps build trust and improves the overall user experience by providing valuable insights.
+🏠 Property Management
 
-- **Search and Filtering** (Planned)  
-  Provides users with the ability to search properties by location, price range, and availability. Advanced filters like amenities and ratings will enhance search accuracy and user convenience.
+Hosts can create, update, and delete listings
 
-  Securing the backend APIs of the AirBnB Clone is essential to protect sensitive data, prevent unauthorized access, and ensure a safe experience for users. The following security measures will be implemented throughout the project:
+Property details include:
 
-- **Authentication**  
-  Verifies the identity of users through secure login mechanisms (e.g., email and password with hashed storage). Authentication ensures that only registered users can access protected endpoints and prevents impersonation.
+Title
 
-- **Authorization**  
-  Determines what actions a user is allowed to perform based on their role (e.g., guest, host, admin). This prevents users from accessing or modifying data that does not belong to them (e.g., a guest trying to edit a host's property).
+Description
 
-- **Input Validation and Sanitization**  
-  Ensures that all incoming data is properly validated and cleaned before being processed. This helps prevent common vulnerabilities such as SQL injection, XSS (Cross-Site Scripting), and data corruption.
+Location
 
-- **Rate Limiting**  
-  Limits the number of API requests a user or IP address can make within a certain time frame. This protects the system from brute force attacks, abuse, and denial-of-service (DoS) threats.
+Pricing
 
-- **Data Encryption**  
-  Sensitive data such as passwords and payment information will be encrypted in transit (via HTTPS) and at rest where applicable. This prevents data leakage during network transmission or server compromise.
+Hosts manage availability and listings lifecycle
 
-- **Token-Based Access (e.g., JWT)**  
-  Secure tokens will be used to manage authenticated sessions. This allows stateless authentication and ensures that user sessions are securely managed across multiple API requests.
+📅 Booking System
+
+Guests can:
+
+Search for available properties
+
+Select check-in and check-out dates
+
+Prevents overlapping bookings
+
+Automatically calculates total booking price
+
+💳 Payment Processing
+
+Simulates secure payment transactions
+
+Links payments directly to bookings
+
+Tracks payment status (pending, completed, failed)
+
+🌟 Reviews & Ratings
+
+Guests can leave reviews after completed stays
+
+Rating system (1–5 stars)
+
+Reviews linked to both users and properties
+
+Enhances trust and transparency on the platform
+
+🔎 Search & Filtering (Planned)
+
+Filter properties by:
+
+Location
+
+Price range
+
+Availability
+
+Ratings
+
+Advanced filters such as amenities (future enhancement)
+
+🔐 Security & Access Control
+
+Authentication using tokens or sessions
+
+Authorization based on user roles
+
+Input validation and sanitization
+
+Rate limiting to prevent abuse
+
+Secure data handling with HTTPS
 
 ### Why Security is Crucial
 
